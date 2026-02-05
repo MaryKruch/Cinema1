@@ -1,0 +1,12 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:vm="clr-namespace:Cinema1.ViewModel"
+                    xmlns:view="clr-namespace:Cinema1.View">
+    <DataTemplate DataType="{x:Type vm:FilmViewModel}">
+        <view:FilmView/>
+    </DataTemplate>
+    <DataTemplate DataType="{x:Type vm:HomeViewModel}">
+        <view:HomeView/>
+    </DataTemplate>
+
+</ResourceDictionary>
